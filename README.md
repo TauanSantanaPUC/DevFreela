@@ -16,4 +16,4 @@ API REST completa de um sistema de projetos de freelances.
 - Cadastro, Listagem, Detalhes, Atualização e Remoção de Projetos
 - Início e Conclusão de Projetos
 - Cadastro de Comentário em Projeto
-- Cadastro, Detalhes e Login de Usuário
+- Cadastro, Detalhes e Login de Usuários
